@@ -8,8 +8,12 @@ ${LOGIN_BUTTON}      css=button[type="submit"]
 
 *** Keywords ***
 Open Login Page
-    [Arguments]    ${url}    ${browser}=chrome
-    Open Browser    ${url}    ${browser}
+    [Arguments]    ${url}    ${browser}=brave
+    IF    '${browser}' == 'brave'
+        Open Browser    ${url}    chrome    options=binary_location="/usr/bin/brave-browser"
+    ELSE
+        Open Browser    ${url}    ${browser}
+    END
 
 Login With Credentials
     [Arguments]    ${username}    ${password}

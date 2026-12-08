@@ -42,5 +42,6 @@ robot tests/login.robot
 
 Adapter les locateurs de la page dans `resources/pages/login_page.resource` et
 le locateur de confirmation dans `variables/config.py` a l'application cible.
-Selenium doit pouvoir trouver un navigateur compatible avec la valeur de
-`BROWSER` (Chrome par defaut).
+Brave est le navigateur par defaut (`/usr/bin/brave-browser`). Pour utiliser
+Firefox a la place, definir `BROWSER=firefox`; Selenium doit pouvoir trouver
+le navigateur et son pilote.
